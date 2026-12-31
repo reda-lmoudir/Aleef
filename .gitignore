@@ -1,0 +1,12 @@
+*.jks
+*.keystore
+*.apk
+*.idsig
+build/
+obj/
+classes.dex
+__pycache__/
+*.pyc
+assets/*.woff2
+res/mipmap-*/ic_launcher.png
+res/drawable-xxxhdpi/
