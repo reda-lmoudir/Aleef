@@ -2,21 +2,37 @@
 
 <img src="docs/logo.png" width="160" alt="شعار أليف">
 
-# أليف - Aleef
+</div>
+
+<div dir="rtl" align="center">
+
+# أليف - <bdi>Aleef</bdi>
 
 **مصحف حقيقي وتلاوة متزامنة آيةً وكلمة، في تطبيق أندرويد خفيف بلا إعلانات ولا تتبّع.**
+
+</div>
+
+<div align="center">
 
 [![الإصدار](https://img.shields.io/badge/release-v1.24-0a7a5c)](https://github.com/reda-lmoudir/Aleef/releases/tag/v1.24)
 [![أندرويد](https://img.shields.io/badge/Android-app-3ddc84?logo=android&logoColor=white)](#التحميل-والتثبيت)
 [![الحزمة](https://img.shields.io/badge/package-app.aleef-004f41)](#حول-التطبيق)
 
-[**تحميل Aleef.apk**](https://github.com/reda-lmoudir/Aleef/releases/download/v1.24/Aleef.apk)
+</div>
+
+<div dir="rtl" align="center">
+
+[**تحميل <bdi>Aleef.apk</bdi>**](https://github.com/reda-lmoudir/Aleef/releases/download/v1.24/Aleef.apk)
 
 </div>
+
+<div dir="rtl" align="right">
 
 أليف تطبيق قرآن لأندرويد يقرأ فيه المستخدم المصحف الممسوح ضوئياً كما هو، ويستمع إلى التلاوة مع تظليل دقيق يتتبّع الآية والكلمة الحالية ويقلب الصفحة تلقائياً. صُمّم ليكون بسيطاً وواضحاً، ولا يطلب إلا إذن الإنترنت لتحميل المصحف والسور.
 
 ## صور من التطبيق
+
+</div>
 
 <div align="center">
 
@@ -25,6 +41,8 @@
 <img src="docs/settings.png" width="240" alt="شاشة الإعدادات في أليف">
 
 </div>
+
+<div dir="rtl" align="right">
 
 ## المميزات
 
@@ -40,42 +58,60 @@
 
 ## التحميل والتثبيت
 
-أحدث إصدار هو **v1.24**. حمّل ملف التطبيق مباشرة:
+أحدث إصدار هو **<bdi>v1.24</bdi>**. حمّل ملف التطبيق مباشرة:
 
-**[Aleef.apk](https://github.com/reda-lmoudir/Aleef/releases/download/v1.24/Aleef.apk)**
+**[<bdi>Aleef.apk</bdi>](https://github.com/reda-lmoudir/Aleef/releases/download/v1.24/Aleef.apk)**
 
-أو تصفّح [صفحة الإصدارات](https://github.com/reda-lmoudir/Aleef/releases) لمعرفة وصف كل إصدار. بعد التحميل، افتح ملف APK على هاتفك واسمح بالتثبيت من المصدر الذي حمّلت منه إن طلب أندرويد ذلك، ثم أكمل التثبيت.
+أو تصفّح [صفحة الإصدارات](https://github.com/reda-lmoudir/Aleef/releases) لمعرفة وصف كل إصدار. بعد التحميل، افتح ملف <bdi>APK</bdi> على هاتفك واسمح بالتثبيت من المصدر الذي حمّلت منه إن طلب أندرويد ذلك، ثم أكمل التثبيت.
 
 ## حول التطبيق
 
-- اسم الحزمة: `app.aleef`
+- اسم الحزمة: <bdi>`app.aleef`</bdi>
 - المنصة: أندرويد
-- الإصدار الحالي: v1.24
+- الإصدار الحالي: <bdi>v1.24</bdi>
 
 ## البناء من المصدر
 
-المشروع تطبيق WebView صغير بلا Gradle: واجهته في `assets/index.html` وجسر أندرويد في `src/app/aleef/`.
+المشروع تطبيق <bdi>WebView</bdi> صغير بلا <bdi>Gradle</bdi>: واجهته في <bdi>`assets/index.html`</bdi> وجسر أندرويد في <bdi>`src/app/aleef/`</bdi>.
 
-الخطوط وأيقونات الإطلاق ملفات ثنائية محفوظة بصيغة base64 تحت `binaries/`، فاسترجعها أولاً بعد الاستنساخ:
+الخطوط وأيقونات الإطلاق ملفات ثنائية محفوظة بصيغة <bdi>base64</bdi> تحت <bdi>`binaries/`</bdi>، فاسترجعها أولاً بعد الاستنساخ:
+
+</div>
+
+<div dir="ltr" align="left">
 
 ```sh
 ./restore-binaries.sh
 ```
 
-ثم ابنِ على لينكس بعد تثبيت الحزم المذكورة في أول `build.sh`:
+</div>
+
+<div dir="rtl" align="right">
+
+ثم ابنِ على لينكس بعد تثبيت الحزم المذكورة في أول <bdi>`build.sh`</bdi>:
+
+</div>
+
+<div dir="ltr" align="left">
 
 ```sh
 ./build.sh
 ```
 
-ينتج ملف APK موقّعاً بمفتاح تصحيح يولّده السكربت محلياً إن لم يوجد. إن أردت نشر نسختك الخاصة، ولّد مفتاح توقيع خاصاً بك واحتفظ به في مكان آمن ولا تشاركه؛ هذا المفتاح ليس جزءاً من المستودع.
+</div>
+
+<div dir="rtl" align="right">
+
+ينتج ملف <bdi>APK</bdi> موقّعاً بمفتاح تصحيح يولّده السكربت محلياً إن لم يوجد. إن أردت نشر نسختك الخاصة، ولّد مفتاح توقيع خاصاً بك واحتفظ به في مكان آمن ولا تشاركه؛ هذا المفتاح ليس جزءاً من المستودع.
 
 ## المصادر والبيانات
 
 نذكر المصادر بصدق:
 
-- صور صفحات المصحف المدني وبيانات مواضع الآيات وتوقيتات القرّاء الرسميين من مشروع Quran Android.
-- بيانات وتوقيتات إضافية من quran.com.
-- مصحف قالون المغربي وبياناته من motakafi.
-- تسجيلات علاء عقل من archive.org.
+- صور صفحات المصحف المدني وبيانات مواضع الآيات وتوقيتات القرّاء الرسميين من مشروع <bdi>Quran Android</bdi>.
+- بيانات وتوقيتات إضافية من <bdi>quran.com</bdi>.
+- مصحف قالون المغربي وبياناته من <bdi>motakafi</bdi>.
+- تسجيلات علاء عقل من <bdi>archive.org</bdi>.
 - توقيتات كلمات علاء عقل تقريبية داخل الآية، بينما مزامنة قالون تكون على الآية كاملة.
+
+</div>
