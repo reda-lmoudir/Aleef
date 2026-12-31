@@ -1,10 +1,17 @@
-# Aleef is an Android app written in Java. The WebView UI and its
-# generated timing/position data live under assets/, and the Python
-# scripts under tools/ only generate that data at build time, so keep
-# them out of the repository language statistics.
-assets/** linguist-vendored
-binaries/** linguist-vendored
-docs/** linguist-vendored
-tools/** linguist-generated
-*.b64 linguist-vendored
-src/**/*.java linguist-language=Java
+# Aleef is an Android app written in Java, built with shell scripts.
+# The WebView UI and its generated timing/position data live under
+# assets/, and the Python scripts under tools/ only generate that data
+# at build time, so keep them out of the language statistics and let
+# the languages actually used (Java and Shell) show.
+*.html linguist-vendored=true -linguist-detectable
+*.htm linguist-vendored=true -linguist-detectable
+*.css linguist-vendored=true -linguist-detectable
+*.js linguist-generated=true -linguist-detectable
+*.xml -linguist-detectable
+*.b64 linguist-vendored=true -linguist-detectable
+assets/** linguist-vendored=true linguist-generated=true -linguist-detectable
+binaries/** linguist-vendored=true -linguist-detectable
+docs/** linguist-vendored=true -linguist-detectable
+tools/** linguist-generated=true -linguist-detectable
+*.java linguist-language=Java linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
