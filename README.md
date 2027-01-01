@@ -14,17 +14,12 @@
 
 <div align="center">
 
-<a href="https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk"><img src="docs/btn-download.svg" width="31%" alt="تحميل التطبيق"></a>
-<a href="https://ko-fi.com/redalmoudir"><img src="docs/btn-kofi.svg" width="31%" alt="ادعم على Ko-fi"></a>
-<a href="LICENSE"><img src="docs/btn-rights.svg" width="31%" alt="الحقوق محفوظة"></a>
+<a href="https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk"><img src="docs/btn-download.svg" width="92%" alt="تحميل التطبيق"></a>
+<a href="https://ko-fi.com/redalmoudir"><img src="docs/btn-kofi.svg" width="92%" alt="ادعم على Ko-fi"></a>
+<a href="LICENSE"><img src="docs/btn-rights.svg" width="92%" alt="الحقوق محفوظة"></a>
 
 </div>
 
-<div dir="rtl" align="center">
-
-[الإصدارات](https://github.com/reda-lmoudir/Aleef/releases) · [⭐ نجمة](https://github.com/reda-lmoudir/Aleef/stargazers) · [الدعم](https://github.com/reda-lmoudir/Aleef/issues) · أندرويد <bdi>`app.aleef`</bdi>
-
-</div>
 
 <div dir="rtl" align="right">
 
@@ -56,11 +51,11 @@
 - ** مزامنة الآية والكلمة**: تظليل متصل كتحديد النص يغطي الآية كاملة ويقف عند علامتها، وردي افتراضياً وقابل لتغيير اللون والقوة، وكلمة حالية بدرجة أقوى تنتقل بسلاسة أثناء التلاوة.
 - ** لمس الآية لتشغيلها** من موضعها في الصفحة، وضغط مطوّل لمشاركة نصها.
 - ** تكرار للحفظ**: تكرار الآية الحالية أو مقطع من آية إلى آية، بعدد مرات يختاره المستخدم.
-- **⬇ تحميل دون إنترنت**: مصحف كامل لقارئ واحد من مكان مخصص، وسور كل قارئ على حدة، مع إشعار تقدم وإيقاف واستئناف وإدارة التخزين من الإعدادات.
+- **تحميل دون إنترنت**: مصحف كامل لقارئ واحد من مكان مخصص، وسور كل قارئ على حدة، مع إشعار تقدم وإيقاف واستئناف وإدارة التخزين من الإعدادات.
 - ** إعدادات واضحة بلا تشتيت**: قائمة واحدة بسيطة، كل سطر بقيمته الحالية ويفتح صفحته، وكل تغيير يُحفظ مباشرة.
 - ** خصوصية**: بلا إعلانات وبلا تتبّع، والمكان يُحفظ على الهاتف فقط.
 
-## ⬇ التحميل والتثبيت
+## التحميل والتثبيت
 
 أحدث إصدار هو **<bdi>v1.65</bdi>**. حمّل ملف التطبيق مباشرة:
 
@@ -71,7 +66,7 @@
 ## ادعم المشروع
 
 - **ادعم المشروع على [Ko-fi](https://ko-fi.com/redalmoudir)** إن أردت المساهمة في استمرار تطويره.
-- ⭐ **ضع نجمة للمستودع** إن أعجبك التطبيق، فهي تساعد غيرك على اكتشافه.
+- **ضع نجمة للمستودع** إن أعجبك التطبيق، فهي تساعد غيرك على اكتشافه.
 - **افتح [Issue](https://github.com/reda-lmoudir/Aleef/issues)** إن وجدت خطأ أو عندك اقتراح.
 - **شارك التطبيق** مع من ينتفع به.
 
