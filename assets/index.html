@@ -1053,7 +1053,8 @@ function renderSettings(keepScroll){const st=storageData(),sb=$('setbody'),sc=(k
   <div class="setrow" onclick="all()"><div class="grow"><b>تحميل مصحف كامل لقارئ واحد</b><small>بطاقة مخصصة في تبويب التنزيلات مع الحجم والتقدم والإيقاف والاستئناف</small></div><span class="setval">فتح ▾</span></div>
   <p class="setnote">مجموع ما حمّله التطبيق على الجهاز: ${fmtSize(st.total)}. الحذف هنا يزيل الملفات فقط، ويمكن تحميلها من جديد في أي وقت.</p>`;
  const aboutBody=`
-  <div class="setrow"><div class="grow"><b>أليف - Aleef</b><small>الإصدار 1.65 (محتوى 1.46)</small></div></div>
+  <div class="setrow"><div class="grow"><b>أليف - Aleef</b><small>الإصدار 1.66 (محتوى 1.46)</small></div></div>
+  <p class="setnote">© 2026-2027 رضا الحمودي (Reda Lehmoudi). جميع الحقوق محفوظة؛ لا يجوز نسخ التطبيق أو كوده أو تعديله أو توزيعه أو استعماله تجارياً دون إذن كتابي. محتوى الطرف الثالث خاضع لتراخيص أصحابه أدناه.</p>
   <p class="setnote">المصادر: صفحات المصحف المدني ومواضع الآيات وتلاوات القرّاء الرسميين وتوقيتاتها من Quran Android وquran.com، ومصحف التجويد الملوّن والمصحف المغربي برواية قالون وقرّاؤه من مصادر Quran Android الرسمية، والمظهر المزخرف من motakafi، وتلاوة علاء عقل من archive.org مع توقيتات آيات مولّدة بمطابقة التسجيل نفسه، وأصوات الأذان من Wikimedia Commons برخصها المذكورة في صفحة صوت المؤذن، وصوت أذان علي بن أحمد ملا — الحرم المكي مصدره موقع السبيل Assabile، وبموافقة دعم الموقع كما أخبر رضا في 31 دجنبر 2026، ولقطة الموافقة ستُرفق لاحقاً.</p>`;
  const bodies={place:placeBody,adhan:adhanBody,voice:voiceBody,remind:remindBody,rec:recBody,theme:themeBody,hl:hlBody,dl:dlBody,about:aboutBody};
  $('settitle').textContent=setPage?SET_TITLES[setPage]:'الإعدادات';
@@ -1073,7 +1074,7 @@ function renderSettings(keepScroll){const st=storageData(),sb=$('setbody'),sc=(k
   +row('hl','hlpen','تحديد الآية','لون التحديد وقوته أثناء التلاوة',hlColName+' • '+hlStrName)
   +`<div class="v3lab">الهاتف</div>`
   +row('dl','down','التحميلات على الهاتف','السور والمصاحف المحفوظة ومساحتها','')
-  +row('about','info','عن التطبيق','المصادر والتراخيص','الإصدار 1.65',true)
+  +row('about','info','عن التطبيق','المصادر والتراخيص','الإصدار 1.66',true)
   +`<p class="v3note">كل تغيير <b>يُحفظ مباشرة</b>، بلا زر حفظ</p>`;
  }
  if(sb)sb.scrollTop=sc;
