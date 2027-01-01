@@ -1,17 +1,24 @@
-# Aleef is an Android app written in Java, built with shell scripts.
-# The WebView UI and its generated timing/position data live under
-# assets/, and the Python scripts under tools/ only generate that data
-# at build time, so keep them out of the language statistics and let
-# the languages actually used (Java and Shell) show.
-*.html linguist-vendored=true -linguist-detectable
-*.htm linguist-vendored=true -linguist-detectable
-*.css linguist-vendored=true -linguist-detectable
-*.js linguist-generated=true -linguist-detectable
-*.xml -linguist-detectable
+# Aleef language statistics should reflect the code actually written:
+# the WebView interface in assets/index.html (HTML with its CSS and
+# JavaScript inside), assets/prayer.js, the Java Android layer, and
+# the shell build scripts. Generated timing/position data, base64
+# binaries, and documentation images stay out so they do not distort
+# the percentages.
+assets/index.html linguist-language=HTML linguist-detectable=true
+assets/prayer.js linguist-language=JavaScript linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+*.java linguist-language=Java linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+assets/ayah-rects.js linguist-generated=true -linguist-detectable
+assets/ayah-rects-decor.js linguist-generated=true -linguist-detectable
+assets/ayah-rects-tajweed.js linguist-generated=true -linguist-detectable
+assets/ayah-rects-qaloon.js linguist-generated=true -linguist-detectable
+assets/ayah-times.js linguist-generated=true -linguist-detectable
+assets/qaloon.js linguist-generated=true -linguist-detectable
+assets/reciters.js linguist-generated=true -linguist-detectable
+assets/word-data.js linguist-generated=true -linguist-detectable
 *.b64 linguist-vendored=true -linguist-detectable
-assets/** linguist-vendored=true linguist-generated=true -linguist-detectable
 binaries/** linguist-vendored=true -linguist-detectable
 docs/** linguist-vendored=true -linguist-detectable
 tools/** linguist-generated=true -linguist-detectable
-*.java linguist-language=Java linguist-detectable=true
-*.sh linguist-language=Shell linguist-detectable=true
+*.xml -linguist-detectable
