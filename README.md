@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<a href="https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk"><img src="docs/btn-download.svg" width="92%" alt="تحميل التطبيق"></a>
+<a href="https://github.com/reda-lmoudir/Aleef/releases/download/v1.66/Aleef.apk"><img src="docs/btn-download.svg" width="92%" alt="تحميل التطبيق"></a>
 <a href="https://ko-fi.com/redalmoudir"><img src="docs/btn-kofi.svg" width="92%" alt="ادعم على Ko-fi"></a>
 <a href="LICENSE"><img src="docs/btn-rights.svg" width="92%" alt="الحقوق محفوظة"></a>
 
@@ -57,9 +57,9 @@
 
 ## التحميل والتثبيت
 
-أحدث إصدار هو <bdi>v1.65</bdi>. حمّل ملف التطبيق مباشرة:
+أحدث إصدار هو <bdi>v1.66</bdi>، وهو نسخة <bdi>release</bdi> رسمية موقعة بمفتاح المطور رضا الحمودي. حمّل ملف التطبيق مباشرة:
 
-[<bdi>Aleef.apk</bdi>](https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk)
+[<bdi>Aleef.apk</bdi>](https://github.com/reda-lmoudir/Aleef/releases/download/v1.66/Aleef.apk)
 
 أو تصفّح [صفحة الإصدارات](https://github.com/reda-lmoudir/Aleef/releases) لمعرفة وصف كل إصدار. بعد التحميل، افتح ملف <bdi>APK</bdi> على هاتفك واسمح بالتثبيت من المصدر الذي حمّلت منه إن طلب أندرويد ذلك، ثم أكمل التثبيت.
 
@@ -70,12 +70,12 @@
 - افتح [Issue](https://github.com/reda-lmoudir/Aleef/issues) إن وجدت خطأ أو عندك اقتراح.
 - شارك التطبيق مع من ينتفع به.
 
-## ℹ حول التطبيق
+## حول التطبيق
 
 - اسم الحزمة: <bdi>`app.aleef`</bdi>
 - المنصة: أندرويد
 - إصدار المصدر الحالي: <bdi>v1.66</bdi>
-- أحدث إصدار متاح للتحميل: <bdi>v1.65</bdi>
+- أحدث إصدار متاح للتحميل: <bdi>v1.66</bdi> (نسخة <bdi>release</bdi> رسمية موقعة بمفتاح المطور)
 
 ## البناء من المصدر
 

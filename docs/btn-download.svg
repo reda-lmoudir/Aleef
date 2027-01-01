@@ -4,6 +4,6 @@
 <circle cx="716" cy="74" r="40" fill="#ffffff"/>
 <g transform="translate(716,74)" stroke="#0e6b4f" stroke-width="4.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -18 V12"/><path d="M-13 -1 L0 13 L13 -1"/><path d="M-19 21 H19"/></g>
 <text x="652" y="70" text-anchor="end" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="35" font-weight="700" fill="#0d3b2e">تحميل التطبيق</text>
-<text x="652" y="108" text-anchor="end" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="23" fill="#7a7f78">Aleef.apk · الإصدار v1.65</text>
+<text x="652" y="108" text-anchor="end" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="23" fill="#7a7f78">Aleef.apk · الإصدار v1.66</text>
 <path d="M62 58 L46 74 L62 90" stroke="#c9a44c" stroke-width="4.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
