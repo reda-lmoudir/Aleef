@@ -10,3 +10,4 @@ __pycache__/
 assets/*.woff2
 res/mipmap-*/ic_launcher.png
 res/drawable-xxxhdpi/
+assets/adhan/*.mp3
