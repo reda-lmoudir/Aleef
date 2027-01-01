@@ -14,13 +14,15 @@
 
 <div align="center">
 
-[![تحميل](https://img.shields.io/badge/⬇_تحميل-Aleef.apk-0a7a5c?style=for-the-badge)](https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk)
-[![الإصدار](https://img.shields.io/github/v/release/reda-lmoudir/Aleef?style=for-the-badge&label=الإصدار&color=004f41)](https://github.com/reda-lmoudir/Aleef/releases)
-[![النجوم](https://img.shields.io/github/stars/reda-lmoudir/Aleef?style=for-the-badge&label=⭐_ادعمنا_بنجمة&color=c9a227)](https://github.com/reda-lmoudir/Aleef/stargazers)
-[![الدعم على Ko-fi](https://img.shields.io/badge/☕_ادعم_المشروع-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/redalmoudir)
-[![الدعم](https://img.shields.io/badge/💬_الدعم-افتح_Issue-555?style=for-the-badge)](https://github.com/reda-lmoudir/Aleef/issues)
-[![أندرويد](https://img.shields.io/badge/Android-app.aleef-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#التحميل-والتثبيت)
-[![الحقوق](https://img.shields.io/badge/©_الحقوق-محفوظة_لرضا_الحمودي-555?style=for-the-badge)](LICENSE)
+<a href="https://github.com/reda-lmoudir/Aleef/releases/download/v1.65/Aleef.apk"><img src="docs/btn-download.svg" width="31%" alt="تحميل التطبيق"></a>
+<a href="https://ko-fi.com/redalmoudir"><img src="docs/btn-kofi.svg" width="31%" alt="ادعم على Ko-fi"></a>
+<a href="LICENSE"><img src="docs/btn-rights.svg" width="31%" alt="الحقوق محفوظة"></a>
+
+</div>
+
+<div dir="rtl" align="center">
+
+[الإصدارات](https://github.com/reda-lmoudir/Aleef/releases) · [⭐ نجمة](https://github.com/reda-lmoudir/Aleef/stargazers) · [💬 الدعم](https://github.com/reda-lmoudir/Aleef/issues) · أندرويد <bdi>`app.aleef`</bdi>
 
 </div>
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="372" height="88" viewBox="0 0 372 88" role="img" aria-label="ادعم على Ko-fi">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f6ecd4"/>
+</linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e8c766"/><stop offset="1" stop-color="#c9a227"/>
+</linearGradient>
+<clipPath id="clip"><rect x="1.5" y="1.5" width="369" height="85" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="372" height="88" fill="url(#bg)"/>
+<circle cx="356" cy="-14" r="58" fill="#ffffff" opacity="0.07"/>
+<circle cx="18" cy="96" r="46" fill="#ffffff" opacity="0.05"/>
+<rect width="372" height="4" fill="url(#gold)"/>
+</g>
+<rect x="1.5" y="1.5" width="369" height="85" rx="18" fill="none" stroke="#c9a227" stroke-width="2"/>
+<circle cx="322" cy="46" r="27" fill="#004f41"/>
+<circle cx="322" cy="46" r="27" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<g stroke="#f7ecd0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M309 40 H331 V54 a7 7 0 0 1 -7 7 H316 a7 7 0 0 1 -7 -7 Z"/>
+<path d="M331 43 h3 a6 6 0 0 1 0 12 h-3"/>
+<path d="M316 31 c-2.5 3 2.5 4 0 7 M324 31 c-2.5 3 2.5 4 0 7" stroke-width="3.2"/></g>
+<path d="M320 56.5 c-4.5-3.4-6.5-5.6-6.5-8 a3.6 3.6 0 0 1 6.5-2 a3.6 3.6 0 0 1 6.5 2 c0 2.4-2 4.6-6.5 8Z" fill="#e5484d"/>
+<text x="282" y="43" text-anchor="end" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="25" font-weight="700" fill="#004f41">ادعم على Ko-fi</text>
+<text x="282" y="68" text-anchor="end" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="15.5" fill="#7a6a3f">ساهم في استمرار التطوير</text>
+</svg>
